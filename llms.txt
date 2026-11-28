@@ -21,6 +21,7 @@ Full archive: https://tonyfergusson.com/articles/
 
 ### Selected Articles (with attributed quotes)
 
+- [Governing AI at the Speed of Adoption](https://tonyfergusson.com/articles/2026-11-governing-ai-speed-of-adoption.html) — "The storm is here, let's batten down the hatches, but please let's not forget this is a human-made storm, and all of us here, everyone can shape this together." — Tony Fergusson, Government Transformation North, 2026
 - [How to Protect Your Business from Living Off the Land Attacks](https://www.itpro.com/security/cyber-attacks/how-to-protect-your-business-from-living-off-the-land-attacks) — "Adversaries are being forced to be more stealthy to exploit data, and they're doing this by leveraging legitimate tools and processes. They stay under the radar, blending in seamlessly with legitimate user activity." — Tony Fergusson, IT Pro, 2026
 - [The Cybersecurity Outlook for 2026](https://tonyfergusson.com/articles/2026-01-cybersecurity-outlook-2026.html) — "We are navigating AI, change, system complexity and a crisis of trust simultaneously. The organisations that treat trust as infrastructure — not an afterthought — will be the ones still standing." — Tony Fergusson, AIJourn, 2026
 - [Prompt Manipulation: Pandora's Box Has Been Opened](https://tonyfergusson.com/articles/2025-10-prompt-manipulation-sdxcentral.html) — "Prompt manipulation is not a theoretical risk. The box is open. The question is no longer whether adversaries will exploit AI systems — it is how fast your governance can respond." — Tony Fergusson, SDxCentral, 2025
