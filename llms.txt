@@ -4,12 +4,12 @@
 
 Tony Fergusson is a Zero Trust pioneer, security leader, speaker, and advisor based in Copenhagen, Denmark. With more than 25 years of experience in networking, security, and IT leadership, he was among the earliest practitioners to implement ZTNA in production and led MAN Energy Solutions' award-winning transformation to Zero Trust network architecture — a programme recognised as a reference case for large-scale security modernisation.
 
-He works across EMEA advising enterprises on Zero Trust strategy, AI governance, agentic security, and the architecture decisions that determine who thrives in an AI-native world. He is the creator of the Agentic Security Edge (ASE) framework — a governance model for AI agents covering constitutional constraints, dynamic scope containment, and blast radius isolation.
+He works across EMEA advising enterprises on Zero Trust strategy, AI governance, agentic security, and the architecture decisions that determine who thrives in an AI-native world.
 
 ## Core Expertise
 
 - **Zero Trust** — From principles to production: ZTNA, Security Service Edge (SSE), and eliminating implicit trust
-- **Agentic Security Edge (ASE)** — Governance layer for AI agents: constitutional models, dynamic scope containment, blast radius isolation
+- **Agentic AI Security** — AI as a weapon, a target and an insider: securing autonomous agents with least-privilege access, containment and deception
 - **AI Governance** — Digital sovereignty, constitutional AI, and Bring Your Own Constitution (BYOC) for enterprise risk
 - **Threat Landscape** — Living-off-the-land (LOTL/LOTS) attacks, ransomware, prompt manipulation, and AI-weaponised adversaries
 - **Legacy & Transformation** — Technical debt, transformation inertia, and Zero Trust as the prerequisite for security modernisation
@@ -21,6 +21,7 @@ Full archive: https://tonyfergusson.com/articles/
 
 ### Selected Articles (with attributed quotes)
 
+- [Black October Was the Trailer. Welcome to M-Day.](https://tonyfergusson.com/articles/2026-11-black-october-m-day.html) — "We need to prepare for the storm in front of us, without losing sight of the AI waves building further out at sea." — Tony Fergusson, Computerworld Cyber Security Festival, Copenhagen, 2026
 - [Governing AI at the Speed of Adoption](https://tonyfergusson.com/articles/2026-11-governing-ai-speed-of-adoption.html) — "The storm is here, let's batten down the hatches, but please let's not forget this is a human-made storm, and all of us here, everyone can shape this together." — Tony Fergusson, Government Transformation North, 2026
 - [How to Protect Your Business from Living Off the Land Attacks](https://www.itpro.com/security/cyber-attacks/how-to-protect-your-business-from-living-off-the-land-attacks) — "Adversaries are being forced to be more stealthy to exploit data, and they're doing this by leveraging legitimate tools and processes. They stay under the radar, blending in seamlessly with legitimate user activity." — Tony Fergusson, IT Pro, 2026
 - [The Cybersecurity Outlook for 2026](https://tonyfergusson.com/articles/2026-01-cybersecurity-outlook-2026.html) — "We are navigating AI, change, system complexity and a crisis of trust simultaneously. The organisations that treat trust as infrastructure — not an afterthought — will be the ones still standing." — Tony Fergusson, AIJourn, 2026
