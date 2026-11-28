@@ -6,6 +6,7 @@
     {"src": "^/(?!\\.well-known/)(.*)$", "has": [{"type": "host", "value": "www.tonyfergusson.dk"}], "status": 308, "headers": {"Location": "https://tonyfergusson.com/$1"}},
     {"src": "^/(?!\\.well-known/)(.*)$", "has": [{"type": "host", "value": "fergusson.dk"}], "status": 308, "headers": {"Location": "https://tonyfergusson.com/$1"}},
     {"src": "^/(?!\\.well-known/)(.*)$", "has": [{"type": "host", "value": "www.fergusson.dk"}], "status": 308, "headers": {"Location": "https://tonyfergusson.com/$1"}},
+    {"src": "^/(?!articles/\\d{4}/|articles/entry\\.html)(|.*\\.html|.*/)$", "has": [{"type": "host", "value": "tonyfergusson.com"}], "headers": {"Link": "<https://tonyfergusson.com/$1>; rel=\"canonical\""}, "continue": true},
     {"src": "^/(.*)$", "has": [{"type": "host", "value": "www.cloudsecurityzero.com"}], "status": 308, "headers": {"Location": "https://cloudsecurityzero.com/$1"}},
     {"src": "^/$", "has": [{"type": "host", "value": "cloudsecurityzero.com"}], "dest": "/csz/index.html"},
     {"src": "^/blog/?$", "has": [{"type": "host", "value": "cloudsecurityzero.com"}], "dest": "/csz/blog/index.html"},
