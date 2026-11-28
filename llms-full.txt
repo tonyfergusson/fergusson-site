@@ -8,7 +8,7 @@ Tony Fergusson is a Zero Trust pioneer, security leader, speaker, and advisor ba
 
 He led MAN Energy Solutions' award-winning digital transformation to Zero Trust network architecture — a programme recognised as a reference case for large-scale security modernisation. He works across EMEA advising enterprises on Zero Trust strategy, AI governance, agentic security architecture, and the decisions that determine who thrives in an AI-native world.
 
-Tony is the creator of the **Agentic Security Edge (ASE)** framework — a governance model for AI agents that addresses constitutional constraints, dynamic scope containment, and blast radius isolation. He speaks globally on Zero Trust, AI risk, ransomware, digital sovereignty, and the transformation inertia that holds enterprises back.
+He speaks globally on Zero Trust, AI risk, ransomware, digital sovereignty, and the transformation inertia that holds enterprises back.
 
 **Contact:** tony@fergusson.dk  
 **Location:** Copenhagen, Denmark  
@@ -21,8 +21,8 @@ Tony is the creator of the **Agentic Security Edge (ASE)** framework — a gover
 ### Zero Trust
 Zero Trust is not a product — it is an architectural philosophy. The principle of never trust, always verify, underpins every decision about who and what gets access to enterprise resources. Tony was among the first practitioners to implement ZTNA in production and has argued consistently that the perimeter model is not just outdated — it is actively dangerous. Security Service Edge (SSE) is the practical delivery mechanism for Zero Trust principles in a cloud-first world.
 
-### Agentic Security Edge (ASE)
-As AI agents begin operating autonomously within enterprise infrastructure, a new governance layer is required. The ASE framework defines constitutional constraints for agents — limiting what they can touch, know, and decide — through dynamic scope containment and blast radius isolation. This is the security challenge of the next decade: ensuring autonomous systems cannot be weaponised against the organisations that deploy them.
+### Agentic AI Security
+AI is changing cyber in three ways: as a weapon, as a target, and as an insider. Autonomous agents now run whole intrusions at machine speed, and the agents organisations deploy themselves hold real access with no one watching. Tony argues that defenders must take applications off the internet, eliminate lateral movement so every resource is an island, and use deception, because no legitimate user or agent has a reason to touch a decoy.
 
 ### AI Governance & Digital Sovereignty
 Enterprises must define who controls their data, their models, and their AI governance frameworks. Tony advocates for "Bring Your Own Constitution" (BYOC) — organisational AI governance policies that travel with the agent, not the platform. Digital sovereignty is not just a geopolitical concern: it is an enterprise risk management imperative.
@@ -41,6 +41,13 @@ Trust is the defining competitive advantage of the next decade. Organisations th
 ## Complete Writing Archive
 
 ### 2026
+- **[Black October Was the Trailer. Welcome to M-Day.](https://tonyfergusson.com/articles/2026-11-black-october-m-day.html)** — Keynote, Computerworld Cyber Security Festival, Copenhagen, November 2026
+  > "We need to prepare for the storm in front of us, without losing sight of the AI waves building further out at sea." — Tony Fergusson
+- **[Governing AI at the Speed of Adoption](https://tonyfergusson.com/articles/2026-11-governing-ai-speed-of-adoption.html)** — Keynote, Government Transformation North, Manchester, November 2026
+  > "The storm is here, let's batten down the hatches, but please let's not forget this is a human-made storm, and all of us here, everyone can shape this together." — Tony Fergusson
+- **[AI Briefing at Silverstone — Navigating the AI Storm](https://tonyfergusson.com/articles/entry.html?slug=2026-11-ai-briefing-silverstone)** — Keynote, Silverstone, November 2026
+  > "Be an Apocaloptimist, the storm is human-made, so we can steer it, and build for the sunshine after." — Tony Fergusson
+- **[DigitalScotland 2026 — Cyber Resilience: Supply Chains, AI Threats and Zero Trust](https://tonyfergusson.com/articles/entry.html?slug=2026-11-digitalscotland-2026-keynote)** — Keynote, Edinburgh, November 2026
 - **[The Cybersecurity Outlook for 2026: Navigating AI, Change, System Complexity and a Crisis of Trust](https://tonyfergusson.com/articles/2026-01-cybersecurity-outlook-2026.html)** — AIJourn, January 2026
   > "We are navigating AI, change, system complexity and a crisis of trust simultaneously. The organisations that treat trust as infrastructure — not an afterthought — will be the ones still standing." — Tony Fergusson
 
@@ -202,4 +209,4 @@ Trust is the defining competitive advantage of the next decade. Organisations th
 
 ---
 
-*Last updated: May 2026. Full archive at https://tonyfergusson.com/articles/*
+*Last updated: November 2026. Full archive at https://tonyfergusson.com/articles/*
