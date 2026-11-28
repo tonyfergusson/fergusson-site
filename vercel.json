@@ -2,6 +2,8 @@
   "buildCommand": "node scripts/build-csz.mjs",
   "outputDirectory": ".",
   "routes": [
+    {"src": "^/(?!\\.well-known/)(.*)$", "has": [{"type": "host", "value": "tonyfergusson.dk"}], "status": 308, "headers": {"Location": "https://tonyfergusson.com/$1"}},
+    {"src": "^/(?!\\.well-known/)(.*)$", "has": [{"type": "host", "value": "www.tonyfergusson.dk"}], "status": 308, "headers": {"Location": "https://tonyfergusson.com/$1"}},
     {"src": "^/(.*)$", "has": [{"type": "host", "value": "www.cloudsecurityzero.com"}], "status": 308, "headers": {"Location": "https://cloudsecurityzero.com/$1"}},
     {"src": "^/$", "has": [{"type": "host", "value": "cloudsecurityzero.com"}], "dest": "/csz/index.html"},
     {"src": "^/blog/?$", "has": [{"type": "host", "value": "cloudsecurityzero.com"}], "dest": "/csz/blog/index.html"},
