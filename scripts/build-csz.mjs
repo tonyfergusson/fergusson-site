@@ -16,7 +16,7 @@
 // The repo files are only changed inside the build container; nothing here is
 // committed. No dependencies: plain Node.
 
-import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs';
+import { readFileSync, writeFileSync, mkdirSync, existsSync, readdirSync } from 'node:fs';
 
 const CSZ = 'https://cloudsecurityzero.com';
 const TF = 'https://tonyfergusson.com';
@@ -178,6 +178,19 @@ for (const p of posts) {
   writeFileSync(p.file, src);
 }
 
+// ---- 3b. Canonical on every other tonyfergusson.com page. The Cloud Security Zero copies
+// above already carry a canonical to cloudsecurityzero.com, so pages that have one are skipped.
+const tfCanon = [['speaking.html', `${TF}/speaking.html`], ['gallery.html', `${TF}/gallery.html`], ['articles/index.html', `${TF}/articles/`]];
+for (const f of readdirSync('articles')) if (f.endsWith('.html') && f !== 'index.html' && f !== 'entry.html') tfCanon.push([`articles/${f}`, `${TF}/articles/${f}`]);
+let canonAdded = 0;
+for (const [f, url] of tfCanon) {
+  if (!existsSync(f)) continue;
+  const src = readFileSync(f, 'utf8');
+  if (src.includes('rel="canonical"') || !src.includes('</title>')) continue;
+  writeFileSync(f, src.replace('</title>', `</title>\n<link rel="canonical" href="${url}">`));
+  canonAdded++;
+}
+
 // ---- 4a. Blog index
 const byYear = {};
 for (const p of posts) (byYear[p.date.slice(0, 4)] ||= []).push(p);
@@ -217,7 +230,29 @@ const dateOf = Object.fromEntries(data.articles.map(a => [a.slug, a.date]));
 const tfUrls = [[`${TF}/`, today], [`${TF}/articles/`, today]];
 for (const f of ['speaking.html', 'gallery.html']) if (existsSync(f)) tfUrls.push([`${TF}/${f}`, null]);
 for (const s of staticPages) if (!cszSlugs.has(s) && existsSync(`articles/${s}.html`)) tfUrls.push([`${TF}/articles/${s}.html`, dateOf[s] || null]);
+// static article pages not listed in staticPages (e.g. articles/exploiting-trust.html)
+const listed = new Set(tfUrls.map(([u]) => u));
+for (const f of readdirSync('articles')) {
+  const s = f.replace(/\.html$/, ''), u = `${TF}/articles/${f}`;
+  if (f.endsWith('.html') && f !== 'index.html' && f !== 'entry.html' && !cszSlugs.has(s) && !listed.has(u)) { tfUrls.push([u, dateOf[s] || null]); listed.add(u); }
+}
+// articles and talks that only have a dynamic page
+for (const a of data.articles) if (!cszSlugs.has(a.slug) && !existsSync(`articles/${a.slug}.html`)) tfUrls.push([`${TF}/articles/entry.html?slug=${encodeURIComponent(a.slug)}`, a.date || null]);
 writeFileSync('sitemap.xml', urlset(tfUrls));
-writeFileSync('robots.txt', `User-agent: *\nAllow: /\n\nSitemap: ${TF}/sitemap.xml\n`);
+const AI_BOTS = ['GPTBot', 'OAI-SearchBot', 'ChatGPT-User', 'ClaudeBot', 'Claude-SearchBot', 'Claude-User', 'anthropic-ai', 'PerplexityBot', 'Perplexity-User', 'Google-Extended', 'Applebot-Extended', 'Meta-ExternalAgent', 'CCBot', 'Amazonbot', 'DuckAssistBot', 'MistralAI-User'];
+writeFileSync('robots.txt', `# tonyfergusson.com: search engines and AI assistants are welcome.
+User-agent: *
+Allow: /
 
-console.log(`Cloud Security Zero: ${posts.length} posts, blog index, sitemaps written. tonyfergusson.com sitemap: ${tfUrls.length} URLs.`);
+# AI crawlers and assistants (explicitly allowed)
+${AI_BOTS.map(b => `User-agent: ${b}`).join('\n')}
+Allow: /
+
+Sitemap: ${TF}/sitemap.xml
+
+# Summary of Tony Fergusson and his work for large language models:
+# ${TF}/llms.txt
+# ${TF}/llms-full.txt
+`);
+
+console.log(`Cloud Security Zero: ${posts.length} posts, blog index, sitemaps written. tonyfergusson.com sitemap: ${tfUrls.length} URLs, canonical added to ${canonAdded} pages.`);
